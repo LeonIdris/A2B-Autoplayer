@@ -1,0 +1,5 @@
+*.dll
+*.exe
+*.sav
+*.log
+src/test-results/
