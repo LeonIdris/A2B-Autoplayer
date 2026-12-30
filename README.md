@@ -2,15 +2,15 @@
 
 让《A=B》自己写程序过关。可以从第一关一路跑到最后，也可以打开一道题，看它根据输入输出样例生成替换规则，再交给游戏判题。另有一个独立模式会玩「盘古计划」。
 
-[下载 Windows 64 位版](https://github.com/LeonIdris/A2B-Autoplayer/releases/latest) · [详细使用说明](使用说明.md)
+**[下载 Windows 64 位安装器（EXE）](https://github.com/LeonIdris/A2B-Autoplayer/releases/download/v0.6.1/A2B-Autoplayer-Setup.exe)**　·　[手动安装包（ZIP）](https://github.com/LeonIdris/A2B-Autoplayer/releases/download/v0.6.1/A2B-Autoplayer-0.6.1-win64.zip)　·　[详细说明](https://github.com/LeonIdris/A2B-Autoplayer/blob/main/使用说明.md)
 
-## 第一次使用
+1. 关闭 A=B，双击下载的 **A2B-Autoplayer-Setup.exe**。不需要解压或下载源码。
+2. 确认安装器找到的游戏目录，点「确定」安装。没找到时，在 Steam 库右键 A=B → 管理 → 浏览本地文件，在安装器里选中该目录的 A2B.exe。
+3. 从 Steam 启动游戏，点击 **主线 · 从头开始**。看不到浮窗就按 **F8**。想从中途开始，先进入关卡，再点「主线 · 从当前关」。
 
-**先备份游戏目录下的 A2B_Data/save。** 自动判题会保存代码和进度，联网时可能解锁 Steam 成就。
+安装器未做代码签名。可在 [发布页](https://github.com/LeonIdris/A2B-Autoplayer/releases/tag/v0.6.1) 查看校验文件或改用 ZIP。已有 BepInEx 5 时仅安装插件。再次运行安装器可更新或卸载，原插件会备份。卸载保留存档、设置和加载器。
 
-1. 关闭游戏，在 Steam 库右键 A=B，选择「管理 → 浏览本地文件」。
-2. 下载文件名以 win64.zip 结尾的完整包，解压到 A2B.exe 所在目录。已安装 BepInEx 5 的玩家只需把 Autoplayer.dll 放到 BepInEx/plugins。若其他框架已占用 winhttp.dll，请勿覆盖。
-3. 启动游戏，按 F8 显示或隐藏浮窗。想看它逐关解题，请点「主线 · 从头开始」。即使已经拿齐成就，也能重新跑主线。
+**建议先备份 A2B_Data/save。** 自动解题会保存进度，可能解锁 Steam 成就。
 
 | 模式 | 用途 |
 | --- | --- |
@@ -39,3 +39,6 @@ $game = "C:\Games\A2B"
 生成的 Autoplayer.dll 位于当前目录。测试脚本读取本机游戏题目。Smoke 编译选项仅用于隔离副本，会自动运行并退出，请勿用于正式存档。
 
 完整包附带 BepInEx 及其许可文件。仓库不包含游戏本体、关卡数据或玩家存档。
+
+安装器源码在 installer 目录。用 installer/build.ps1 -Zip 指定发布页中的完整 win64.zip 即可构建。
+
