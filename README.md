@@ -42,3 +42,6 @@ $game = "C:\Games\A2B"
 
 安装器源码在 installer 目录。用 installer/build.ps1 -Zip 指定发布页中的完整 win64.zip 即可构建。
 
+## 许可协议
+
+[MIT](LICENSE) 仅适用于 LeonIdris 有权独立授权的原创代码和文档。游戏内容、BepInEx 及其他第三方组件仍受各自的许可条款约束。
